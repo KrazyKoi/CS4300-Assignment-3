@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang='en'>
+  <head>
+    <meta charset='utf-8'>
+    <script src='main.js' type='module'></script>
+    
+    <link rel='shortcut icon' href='data:image/x-icon;,' type='image/x-icon'> 
+  </head>
+  <body>
+    <input 
+       type=range 
+       id=slider 
+       min=0.0005 max=0.1
+       step=any 
+       style='position:absolute; left:0; top:20px; z-index:1'
+    />
+    <input
+      type=checkbox
+      id=toggle
+      style='position:absolute; left:0; top:40px; z-index:1'
+    />
+    <label for="red">Red</label>
+    <input type="radio" id="red" name="color" value="red">
+    <label for="green">Green</label>
+    <input type="radio" id="green" name="color" value="green">
+    <label for="blue">Blue</label>
+    <input type="radio" id="blue" name="color" value="blue">
+    <code class='code'></code>
+
+    <canvas></canvas>
+    
+  </body>
+</html>
